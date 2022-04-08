@@ -1,4 +1,4 @@
-### TÉLÉCHARGEMENT
+### Téléchargement
 
 Pour commencer, il vous faudra le client Curseforge disponible [ici](https://download.curseforge.com/).
 
@@ -8,7 +8,7 @@ Ensuite téléchargez le fichier .zip du Modpack [ici](https://github.com/Megalo
 ***
 
 
-### INSTALLATION
+### Installation
 ![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuz51po0QjoZaNy998JHf%2Fuploads%2FWOAvM2NlqO1SuXGVTv3L%2FFrame%201.png?alt=media&token=d72577f1-8c3d-4967-8afe-c2ce89b5669d)
 
 Après avoir installé Curseforge, veuillez démarrer l'application et rendez-vous sur l'onglet Minecraft. 
