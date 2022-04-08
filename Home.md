@@ -4,9 +4,14 @@ Welcome to the Megalos-Adventure-wiki wiki!
 
 ***
 
-### INFORMATIONS DE BASE
+### Informations
  **Minecraft** : 1.16.5
 
  **Forge** : 36.2.33
 
  RAM conseillée : 6GB ou +
+
+### Installation du modpack
+
+Pour commencer, il vous faudra le client Curseforge disponible [ici](https://download.curseforge.com/).
+Ensuite téléchargez le fichier .zip du modpack ici.
