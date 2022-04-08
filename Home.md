@@ -4,10 +4,13 @@ Welcome to the Megalos-Adventure-wiki wiki!
 
 ***
 
-### Informations
+### **Informations**
+
  **Minecraft** : 1.16.5
 
  **Forge** : 36.2.33
 
- RAM conseillée : 6GB ou +
+ **RAM conseillée** : 6GB ou +
+
+ **Version Modpack** : 0.0.12a
 
