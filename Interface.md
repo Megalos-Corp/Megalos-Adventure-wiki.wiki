@@ -1,5 +1,7 @@
 ![megalos_reforged_ui](https://user-images.githubusercontent.com/52352139/162597790-b8e2f6a8-8757-4261-bae0-523cba25f936.png)
 
+# Boutons
+
 **Options basique**
 
 ![logo-options](https://user-images.githubusercontent.com/52352139/162597822-5e2dd825-4c62-47bd-baa1-7773a16d6be4.png)
