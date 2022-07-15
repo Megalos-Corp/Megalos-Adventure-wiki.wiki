@@ -13,7 +13,7 @@ Version revisiter du premier Modpack Mégalos Adventure, qui est axé principale
 
  **RAM conseillée** : 6GB ou +
 
- **Version Modpack** : 0.0.14a
+ **Version Modpack** : BETA 0.1.1
 
 
 
